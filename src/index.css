@@ -1,0 +1,172 @@
+/* Brutalist / Craigslist-inspired Design */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222222;
+  --link-color: #0000ee;
+  --link-visited: #551a8b;
+  --link-hover: #f0f0f0;
+  --border-color: #dddddd;
+  --header-bg: #f0f8ff;
+  /* Ice Blue tint */
+  --accent-bg: #eeeeee;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Nav */
+.nav-bar {
+  background-color: var(--header-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: 10px 15px;
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: var(--link-color);
+  cursor: pointer;
+}
+
+.nav-bar a:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  font-weight: normal;
+  margin: 15px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+h2 {
+  font-size: 18px;
+  background-color: var(--accent-bg);
+  padding: 5px 10px;
+  margin: 20px 0 10px;
+}
+
+/* Map Containers */
+.map-container {
+  height: 400px;
+  margin: 15px;
+  border: 1px solid #999;
+}
+
+/* Status Badges */
+.status-badge {
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 12px;
+  text-transform: lowercase;
+}
+
+.status-magic {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+  border: 1px solid #7b1fa2;
+  box-shadow: 0 0 5px rgba(123, 31, 162, 0.3);
+}
+
+.status-prime {
+  background-color: #e0ffe0;
+  color: #008800;
+  border: 1px solid #008800;
+}
+
+.status-rough {
+  background-color: #ffffe0;
+  color: #888800;
+  border: 1px solid #888800;
+}
+
+.status-risky {
+  background-color: #fff0e0;
+  color: #cc6600;
+  border: 1px solid #cc6600;
+}
+
+.status-unsafe,
+.status-too {
+  background-color: #ffe0e0;
+  color: #cc0000;
+  border: 1px solid #cc0000;
+}
+
+.status-snow {
+  background-color: #f0f8ff;
+  color: #555;
+  border: 1px solid #999;
+}
+
+/* Lists & Tables */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px;
+}
+
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: left;
+}
+
+th {
+  background-color: #f5f5f5;
+}
+
+/* Inputs & Buttons */
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  font-family: monospace;
+}
+
+button {
+  padding: 6px 12px;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ddd;
+}
